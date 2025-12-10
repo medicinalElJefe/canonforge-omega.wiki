@@ -1,34 +1,66 @@
-flowchart TD
+# CanonForge Omega · Wiki
 
-    subgraph UI["Desktop UI (Electron)"]
-        Console["CanonForge Omega Console"]
-    end
+Welcome to the CanonForge Omega documentation.
 
-    subgraph API["FastAPI Backend (api/app.py)"]
-        Status["/api/status"]
-        Patterns["/api/patterns"]
-        Events["/api/events"]
-        RunPattern["/api/run-pattern"]
-    end
+CanonForge Omega (Ω-OS) is the first **Cognitive Operating System** — a new computational layer that understands:
 
-    subgraph Fusion["Omega Fusion Core (omega_fusion_core)"]
-        Model["OmegaPacket / Domain / State / Role / Channel"]
-        TIC["TICCalculator"]
-        UM["UniversalMomentCalculator"]
-        SeqStore["SequenceStore (~/.omega_fusion/sequences.json)"]
-        Macro["MacroPlayer + MacroExecutor"]
-    end
+- **Intention** (Domain, Role, State, Channel)
+- **Coherence** (144D Deep System Symmetry)
+- **Human-contextual timing** (Universal Moment)
+- **Executable behavioral patterns** (Pattern OS)
 
-    subgraph Core144["Omega 144D Core (omega_144d_core)"]
-        Bus["CoreBus"]
-        DSS["DSSEngine (12x12 to 144D)"]
-        EQ["EventQueue"]
-        Subverse["SubverseCore (188 overlay)"]
-    end
+This project merges cognitive modeling, physics-inspired system dynamics, and automation into a unified framework.
 
-    UI --> API
-    API --> Fusion
-    API --> Core144
-    Fusion --> Core144
-    Core144 --> Fusion
-    Core144 --> API
+---
+
+## 🚀 Core Components
+
+### **Fusion Core (omega_fusion_core)**
+Models the moment:
+- OmegaPacket  
+- TICCalculator  
+- UniversalMomentCalculator  
+- SequenceStore  
+- MacroPlayer + MacroExecutor  
+
+### **Ω144D Coherence Engine (omega_144d_core)**
+Models stability:
+- DSSEngine (12×12 → 144D)
+- EventQueue
+- CoreBus
+- SubverseCore (Ω188 overlay)
+
+### **Pattern OS**
+Models action:
+- JSON pattern sequences  
+- Safe HostMuscles abstraction  
+- Executable behavior engine  
+
+### **Desktop Console (Electron)**
+The visual interface:
+- TIC panel  
+- 12×12 grid  
+- Event log  
+- Pattern execution  
+- Real-time coherence state  
+
+---
+
+## 📚 Recommended Reading Order
+
+1. [Getting Started](./Getting-Started)  
+2. [Architecture Overview](./Architecture-Overview)  
+3. [Fusion Core](./Fusion-Core)  
+4. [144D Core & Ω188 Overlay](./144D-Core-and-188-Overlay)  
+5. [Pattern OS](./Pattern-OS)  
+6. [API Endpoints](./API-Endpoints)  
+7. [Roadmap & Vision](./Roadmap-and-Vision)
+
+---
+
+## 🔗 Quick Links
+
+- **GitHub Repo:** https://github.com/medicinalElJefe/canonforge-omega  
+- **Issues / Requests:** Please open an issue in the repo  
+- **License:** MIT License  
+
